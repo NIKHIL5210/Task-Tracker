@@ -1,0 +1,286 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 750px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #263238;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* Dashboard statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.stat-card span {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* Task input */
+
+.task-input {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Filters */
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background: #e5e7eb;
+    color: #333;
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* Task list */
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #f4f6f9;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+
+li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+li button {
+    margin-left: 0 !important;
+}
+
+li button:last-child {
+    background: #dc2626;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 500px) {
+    .container {
+        padding: 20px;
+    }
+
+    .stats {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 12px 5px;
+    }
+
+    .stat-card h3 {
+        font-size: 12px;
+    }
+
+    .task-input {
+        flex-wrap: wrap;
+    }
+
+    .task-input button {
+        width: 100%;
+    }
+}
+
+/* Task Priority Dropdown */
+
+.task-input select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.task-input input {
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .task-input select {
+        width: 100%;
+    }
+}
+
+/* Priority Badges */
+
+.priority-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    flex: 0 0 auto;
+}
+
+.priority-badge.high {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.priority-badge.medium {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.priority-badge.low {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+/* Due Date Input */
+
+.task-input input[type="date"] {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.task-input input[type="date"]:focus {
+    outline: 2px solid #2563eb;
+}
+
+@media (max-width: 600px) {
+    .task-input input[type="date"] {
+        width: 100%;
+    }
+}
+
+/* Due Date Styling */
+
+.due-date {
+    font-size: 12px;
+    color: #475569;
+    background: #e2e8f0;
+    padding: 6px 10px;
+    border-radius: 6px;
+    flex: 0 0 auto;
+}
+
+/* Overdue Task */
+
+.due-date.overdue {
+    color: #dc2626;
+    background: #fee2e2;
+    font-weight: bold;
+}
+
+/* Responsive task layout */
+
+li {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+    .due-date {
+        font-size: 11px;
+    }
+}
+
+/* Search Box */
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.search-box input:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
